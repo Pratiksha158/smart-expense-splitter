@@ -1,0 +1,39 @@
+body {
+    font-family: 'Segoe UI';
+    background: linear-gradient(to right,#74ebd5,#9face6);
+}
+
+.card {
+    width: 360px;
+    margin: 40px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+h1 { text-align: center; }
+
+.info {
+    background:#e3f2fd;
+    padding:8px;
+    border-radius:6px;
+    font-size:14px;
+}
+
+input, button {
+    width:100%;
+    padding:8px;
+    margin-top:8px;
+}
+
+.summary {
+    background:#f1f8e9;
+    padding:8px;
+    border-radius:6px;
+    font-size:14px;
+}
+
+.clear {
+    background:red;
+    color:white;
+}

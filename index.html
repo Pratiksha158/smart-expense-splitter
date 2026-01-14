@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smart Expense Splitter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+<h1>💸 Smart Expense Splitter</h1>
+<p class="info">
+Enter who paid how much. The app will clearly tell
+who should give money to whom.
+</p>
+
+<h3>➕ Add Expense</h3>
+<input id="name" placeholder="Friend Name">
+<input id="amount" type="number" placeholder="Amount Paid">
+<button onclick="addExpense()">Add Expense</button>
+
+<h3>📋 Expense List</h3>
+<ul id="list"></ul>
+
+<h3>🤝 Final Settlement</h3>
+<div id="calculation" class="info"></div>
+<div id="result" class="summary"></div>
+
+<button class="clear" onclick="clearAll()">Clear All</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
